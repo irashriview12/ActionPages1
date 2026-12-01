@@ -13,4 +13,4 @@ steps:
     with:
       python-version: '3.11'
   - name: Run Python program
-    run: python hello.py
+    run: python New1a.py
